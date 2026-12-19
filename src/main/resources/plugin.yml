@@ -1,0 +1,10 @@
+name: PermissionGuard
+version: 1.0.0
+main: com.mahin.Plugin
+description: A permission manager plugin for Minecraft servers
+author: MahinBro001238
+website: https://github.com/MahinBro001238
+permissions:
+  permissionguard.pg:
+    description: The permission needed to receive update notifications
+    default: op
